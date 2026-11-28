@@ -95,3 +95,12 @@ summary.lm(model.5)
 ```
 
 The adjusted R-squared is 0.7423. This is lower than the previous model, and the second lowest, making this 4th.   
+
+
+## Final ranking from biggest to smallest adjusted R-squared values. 
+
+LENGTH ~ HEADLEN - 0.8434    
+LENGTH ~ CHEST - 0.7869    
+LENGTH ~ NECK - 0.7476    
+LENGTH ~ WEIGHT - 0.7423    
+LENGTH ~ HEADWTH - 0.5321.    
